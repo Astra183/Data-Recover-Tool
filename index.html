@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>TEAM GHOSTX FLASH TOOLS</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Bold",Bold;
+      background: linear-gradient(135deg, #000 0%, #111 100%);
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      text-align: center;
+      padding: 30px 10px;
+    }
+
+    header h1 {
+      font-size: 30px;
+      text-transform: uppercase;
+      letter-spacing: 4px;
+      text-shadow: 0 0 15px #0ff, 0 0 25px #f0f;
+      margin: 0;
+    }
+
+    header img {
+      width: 80px;
+      margin-bottom: 12px;
+      filter: drop-shadow(0 0 12px #0ff);
+    }
+
+    .container {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px 24px;
+      margin: 14px 0;
+      border-radius: 12px;
+      font-size: 18px;
+      font-weight: bold;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: 0.3s;
+      color: #fff;
+      box-shadow: 0 0 15px rgba(255,255,255,0.3);
+      border: none;
+    }
+
+    .btn img {
+      width: 26px;
+      margin-right: 10px;
+    }
+
+    /* Multi-color buttons */
+    .photos { background: linear-gradient(45deg, #ff0066, #ffcc00); }
+    .videos { background: linear-gradient(45deg, #00ccff, #6600ff); }
+    .whatsapp { background: linear-gradient(45deg, #00ff99, #33cc33); }
+    .all { background: linear-gradient(45deg, #ff3300, #ff0099); }
+
+    .btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 25px #fff;
+    }
+
+    .loader {
+      width: 200px;
+      height: 200px;
+      border: 12px solid rgba(255,255,255,0.1);
+      border-top: 12px solid #0ff;
+      border-radius: 50%;
+      animation: spin 1s linear infinite;
+      margin: 30px auto;
+      display: none;
+    }
+
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    .access-denied {
+      color: #ff4444;
+      font-weight: bold;
+      text-align: center;
+      font-size: 22px;
+      text-shadow: 0 0 12px #ff0000, 0 0 24px #ff0000;
+      display: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 12px;
+      opacity: 0.6;
+    }
+    .buttons a:hover {
+  background: linear-gradient(to right, #0ff, #00f6ff, #0ff);
+  color: #000;
+  transform: scale(1.1);
+  box-shadow: 0 0 20px #0ff, 0 0 40px #0ff;
+}
+  </style>
+</head>
+<body>
+  <header>
+    <img src="https://cdn-icons-png.flaticon.com/512/103/103085.png" alt="logo">
+    <h1>TEAM GHOSTX FLASH TOOL</h1>
+  </header>
+
+  <div class="container">
+    <button class="btn photos" onclick="simulate()">📷 Recover Photos</button>
+    <button class="btn videos" onclick="simulate()">🎬 Recover Videos</button>
+    <button class="btn whatsapp" onclick="simulate()">💬 Recover WhatsApp</button>
+    <button class="btn all" onclick="simulate()">💾 Recover All Data</button>
+    <a href="https://wa.link/1mtixp">Whatsapp</a>
+    <div class="loader" id="loader"></div>
+    <div class="access-denied" id="denied">
+      ACCESS DENIED — Your device is not rooted or booted properly.
+    </div>
+  </div>
+
+  <footer>
+    © 2025 Team Ghostx Flash Tool (Data recover App)
+  </footer>
+
+  <script>
+    function simulate(){
+      document.getElementById('loader').style.display = "block";
+      document.getElementById('denied').style.display = "none";
+
+      setTimeout(()=>{
+        document.getElementById('loader').style.display = "none";
+        document.getElementById('denied').style.display = "block";
+      }, 50000);
+    }
+  </script>
+</body>
+</html>
